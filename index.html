@@ -16,7 +16,7 @@
       if (localStorage.getItem('xw-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
     } catch {}
   </script>
-  <link rel="stylesheet" href="assets/home.css">
+  <link rel="stylesheet" href="assets/home.css?v=fig7">
   <style>
     .patent { display: grid; grid-template-columns: 19% 1fr; gap: 20px; margin-top: 26px; }
     .patent-status { color: var(--blue); font-weight: 650; }
@@ -39,7 +39,7 @@
       nav { flex-wrap: wrap; }
     }
   </style>
-  <script src="assets/home.js" defer></script>
+  <script src="assets/home.js?v=fig7" defer></script>
   <script src="assets/ocean.js" defer></script>
 </head>
 
@@ -64,7 +64,7 @@
       <symbol id="paper" viewBox="0 0 24 24"><path d="M14 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8Zm0 0v6h6M8 13h8m-8 4h6"/></symbol>
       <symbol id="quote" viewBox="0 0 24 24"><path d="M3 5h7v7c0 4-3 6-6 7l-1-3c2-1 3-2 3-4H3Zm11 0h7v7c0 4-3 6-6 7l-1-3c2-1 3-2 3-4h-3Z"/></symbol>
       <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></symbol>
-      <symbol id="drag" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></symbol>
+      <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
       <symbol id="waves" viewBox="0 0 43 15"><path d="M1 5c7 0 7-6 14-3s9 5 15 2 7-3 12-1M1 12c7 0 7-6 14-3s9 5 15 2 7-3 12-1"/></symbol>
     </defs>
   </svg>
@@ -160,16 +160,16 @@
           <a href="https://scholar.google.com/citations?user=IK9jUXQAAAAJ&amp;hl=en" rel="noopener" target="_blank" class="more"><span data-zh="谷歌学术">Google Scholar</span><svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <article class="publication" id="fcdconv" aria-labelledby="fcdconv-title">
-          <figure>
-            <div class="comparison">
-              <img width="900" height="600" loading="lazy" src="assets/turtle.webp" alt="A sea turtle swimming over a reef">
-              <svg class="mask" viewBox="0 0 900 600" aria-hidden="true">
-                <path fill="#24eac6" d="M153 217Q146 174 166 166Q230 139 310 192Q346 148 392 142Q535 108 644 191Q682 220 721 236L718 251L703 257Q775 256 814 305L823 326Q814 342 757 313L672 283L658 290Q695 313 705 350Q691 371 603 312L539 327Q618 430 648 495Q638 518 511 430L419 341Q343 346 268 300L237 298Q201 318 156 363L99 422Q80 422 85 381Q95 302 225 263Q160 236 153 217Z"/>
-              </svg>
-              <div class="handle" aria-hidden="true"><svg><use href="#drag"/></svg></div>
-              <input type="range" min="0" max="100" value="49" aria-labelledby="fcdconv-label" hidden>
-            </div>
-            <figcaption id="fcdconv-label"><span data-zh="海龟掩膜示意">Sea turtle mask illustration</span> <span class="hint" data-zh="· 拖动对比">· Drag to compare</span></figcaption>
+          <figure class="framework">
+            <a class="diagram" href="assets/fcdconv-fig7.png" target="_blank" rel="noopener">
+              <span class="diagram-bar">
+                <span class="venue">KBS 2026</span>
+                <span class="figure-label" data-zh="FCDConv · 图 7">FCDConv · Fig. 7</span>
+                <svg aria-hidden="true"><use href="#expand"/></svg>
+              </span>
+              <img src="assets/fcdconv-fig7.png" width="2000" height="979" loading="lazy"
+                   alt="FCDConv architecture with frequency and spatial modulation branches and dynamic kernel aggregation" data-alt-zh="FCDConv 总体架构，包含频域与空间调制分支、动态卷积核生成和聚合">
+            </a>
           </figure>
           <div class="info">
             <h3 id="fcdconv-title" lang="en"><a href="https://doi.org/10.1016/j.knosys.2026.116393" target="_blank" rel="noopener">Frequency-context dynamic convolution and a large-scale benchmark dataset for underwater dense image prediction</a></h3>
@@ -195,18 +195,16 @@
         </article>
 
         <article class="publication" id="hysam" aria-labelledby="hysam-title">
-          <figure>
-            <div class="comparison">
-              <img width="900" height="600" loading="lazy" src="assets/fish.webp" alt="Three clownfish above an anemone">
-              <svg class="mask" viewBox="0 0 900 600" aria-hidden="true">
-                <path fill="#54e9ea" d="M164 198L182 199Q172 132 254 156L281 161Q339 96 361 165Q416 186 453 235Q465 265 405 288L345 303Q330 335 288 326Q280 318 291 295L262 292Q210 316 181 295Q169 285 181 260Q162 257 134 276Q82 287 77 230Q84 139 147 184Z"/>
-                <path fill="#f496ff" d="M577 123L592 126Q584 89 624 107L635 105Q655 74 673 107Q715 125 716 146Q706 164 665 170Q632 200 638 167Q571 176 589 154Q577 151 563 160Q529 162 544 127Q552 106 577 123Z"/>
-                <path fill="#dcff5d" d="M585 347Q591 328 658 312Q677 276 713 318L721 327Q782 314 766 366L792 371Q827 361 829 395Q824 454 767 417L750 407Q749 447 698 410L674 407Q675 448 639 406Q567 364 585 347Z"/>
-              </svg>
-              <div class="handle" aria-hidden="true"><svg><use href="#drag"/></svg></div>
-              <input type="range" min="0" max="100" value="49" aria-labelledby="hysam-label" hidden>
-            </div>
-            <figcaption id="hysam-label"><span data-zh="鱼类实例掩膜示意">Fish instance mask illustration</span> <span class="hint" data-zh="· 拖动对比">· Drag to compare</span></figcaption>
+          <figure class="framework">
+            <a class="diagram" href="assets/hysam-fig7.jpg" target="_blank" rel="noopener">
+              <span class="diagram-bar">
+                <span class="venue">JVCIR 2026</span>
+                <span class="figure-label" data-zh="HySaM · 图 7">HySaM · Fig. 7</span>
+                <svg aria-hidden="true"><use href="#expand"/></svg>
+              </span>
+              <img src="assets/hysam-fig7.jpg" width="1810" height="458" loading="lazy"
+                   alt="HySaM framework with the LoRA image encoder, underwater feature weighted enhancer and segmentation head" data-alt-zh="HySaM 总体框架，包含带 LoRA 的图像编码器、水下特征加权增强器与分割头">
+            </a>
           </figure>
           <div class="info">
             <h3 id="hysam-title" lang="en"><a href="https://doi.org/10.1016/j.jvcir.2025.104656" target="_blank" rel="noopener">HySaM: An improved hybrid SAM and Mask R-CNN for underwater instance segmentation</a></h3>
@@ -276,6 +274,15 @@
       <a href="#home" class="more"><span data-zh="返回顶部">Back to top</span><svg aria-hidden="true"><use href="#up"/></svg></a>
     </div>
   </footer>
+
+  <dialog id="diagram-viewer" aria-labelledby="diagram-title">
+    <div class="section-title">
+      <h2 id="diagram-title"></h2>
+      <a class="more" target="_blank" rel="noopener"><span data-zh="查看原图">Full size</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+      <form method="dialog"><button class="icon-button" aria-label="Close" autofocus><svg aria-hidden="true"><use href="#x"/></svg></button></form>
+    </div>
+    <div class="diagram-scroll" tabindex="0"></div>
+  </dialog>
 
   <dialog id="citation" aria-labelledby="citation-title">
     <div class="section-title">
