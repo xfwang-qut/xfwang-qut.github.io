@@ -1,42 +1,19 @@
-# Clean Academic Homepage
+# Xingfa Wang
 
-This is a minimal personal homepage for GitHub Pages. It keeps only three navigation items:
+[Academic homepage](https://xfwang-qut.github.io/) · Underwater computer vision at Qingdao University of Technology.
 
-- Homepage
-- Publications
-- Blog Posts
+The site runs on GitHub Pages. Open `index.html` or serve this directory through any static web server. No package installation or build step is required.
 
-## File structure
+## Updating the page
 
-```text
-.
-├── index.html
-├── publications.html
-├── blog.html
-├── posts/
-│   └── getting-started.html
-├── assets/
-│   ├── css/style.css
-│   ├── js/main.js
-│   └── img/avatar.svg
-└── .nojekyll
-```
+- Edit `index.html` for the biography, news, publications and datasets. The English text is the default. For short labels, put the Chinese translation in `data-zh`. For text with links or emphasis, use matching paragraphs with `lang="en"` and `lang="zh-CN"`.
+- For a new paper, duplicate a publication article, update the IDs, DOI, authors, resource links and BibTeX template, then link to the article from the news list.
+- Replace `assets/img/1.jpg` to change the profile photo. The wave mark is `assets/wave.svg`. The site layout and responsive styles live in `assets/home.css`.
+- `assets/home.js` handles navigation, language, theme, image comparisons and citations. `assets/ocean.js` animates the fish, sunlight and bubbles. It honors reduced motion and stops when offscreen.
+- The older files in `assets/css` and `assets/js` are kept for the sample post under `posts`.
 
-## How to publish with GitHub Pages
+## Artwork and fonts
 
-1. Create a new empty repository on GitHub.
-2. Upload all files in this folder to the repository root.
-3. Open **Settings → Pages**.
-4. Set **Source** to **Deploy from a branch**.
-5. Choose **main** branch and **/(root)** folder.
-6. Save and wait for GitHub Pages to build.
+The whale watercolor and the two underwater scenes are AI-generated illustrations. The comparison sliders use hand-drawn SVG masks to illustrate segmentation. They do not show research results or samples from MarIS20K-QUT or UW10K.
 
-If you want the final URL to be `https://xfwang-qut.github.io/`, the repository name must be exactly `xfwang-qut.github.io`. Since your old repository already uses this name, you need to delete it, rename it, or overwrite it with these clean files.
-
-## How to edit
-
-- Edit `index.html` for your homepage.
-- Edit `publications.html` for papers.
-- Edit `blog.html` for the blog list.
-- Add new blog articles under `posts/` and link them in `blog.html`.
-- Replace `assets/img/avatar.svg` with your own photo, for example `profile.jpg`, and update the image path in `index.html`.
+DM Sans and Source Serif 4 are served locally under the SIL Open Font License. The licenses are included in [OFL-DM-Sans.txt](assets/OFL-DM-Sans.txt) and [OFL-Source-Serif.txt](assets/OFL-Source-Serif.txt).

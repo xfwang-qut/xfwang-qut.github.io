@@ -1,170 +1,242 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Xingfa-Wang的主页</title>
-  <meta name="description" content="Personal academic homepage of Xingfa Wang." />
-  <link rel="icon" type="image/png" href="assets/img/1f618.png">
-  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xingfa Wang · Underwater Computer Vision</title>
+  <meta name="description" content="Xingfa Wang, Ph.D. student at Qingdao University of Technology. Research on underwater computer vision, dense image prediction, and instance segmentation.">
+  <meta property="og:title" content="Xingfa Wang · Underwater Computer Vision">
+  <meta property="og:image" content="https://xfwang-qut.github.io/assets/ocean.webp">
+  <link rel="canonical" href="https://xfwang-qut.github.io/">
+  <link rel="icon" href="assets/wave.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/source-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try {
+      if (localStorage.getItem('xw-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="assets/home.css">
+  <script src="assets/home.js" defer></script>
+  <script src="assets/ocean.js" defer></script>
 </head>
 
-<body>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="home-link" href="#home">
-        <span class="home-icon">🌐</span>
-        <span>Homepage</span>
-      </a>
+<body id="home">
+  <a href="#about" class="skip" data-zh="跳到正文">Skip to content</a>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+      <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13.3A9 9 0 0 1 10.7 3 9 9 0 1 0 21 13.3Z"/></symbol>
+      <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+      <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.7"/><ellipse cx="12" cy="12" rx="4" ry="9.7"/><path d="M2.3 12h19.4"/></symbol>
+      <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+      <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+      <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.5"/></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m6 4 13 8-13 8Z"/></symbol>
+      <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+      <symbol id="scholar" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1 0 10l4.7 3.5a7.5 7.5 0 0 1 14.6 0L24 10Z"/><circle fill="currentColor" stroke="none" cx="12" cy="15.5" r="6.4"/></symbol>
+      <symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.2.8-.6v-2.2C5.8 21.3 5 19.2 5 19.2c-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2 1.9-.6 3.9-.6 5.8 0 2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"/></symbol>
+      <symbol id="orcid" viewBox="0 0 24 24"><circle fill="currentColor" stroke="none" cx="12" cy="12" r="11.7"/><path stroke="var(--paper)" stroke-width="1.6" d="M7 10v7m4-9v9h2.6a4.5 4.5 0 0 0 0-9Z"/><circle stroke="none" fill="var(--paper)" cx="7" cy="7" r="1.1"/></symbol>
+      <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+      <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-8 8 8-8 8 8"/></symbol>
+      <symbol id="paper" viewBox="0 0 24 24"><path d="M14 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8Zm0 0v6h6M8 13h8m-8 4h6"/></symbol>
+      <symbol id="quote" viewBox="0 0 24 24"><path d="M3 5h7v7c0 4-3 6-6 7l-1-3c2-1 3-2 3-4H3Zm11 0h7v7c0 4-3 6-6 7l-1-3c2-1 3-2 3-4h-3Z"/></symbol>
+      <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></symbol>
+      <symbol id="drag" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></symbol>
+      <symbol id="waves" viewBox="0 0 43 15"><path d="M1 5c7 0 7-6 14-3s9 5 15 2 7-3 12-1M1 12c7 0 7-6 14-3s9 5 15 2 7-3 12-1"/></symbol>
+    </defs>
+  </svg>
 
-      <div class="nav-links" id="navLinks">
-        <a href="#about">About Me</a>
-        <a href="#news">News!!!</a>
-        <a href="#publications">Publications</a>
-        <a href="#patents">Patents</a>
-        <a href="#awards">Awards & Honors</a>
+  <header class="header">
+    <div class="wrap topbar">
+      <a class="brand" href="#home"><img src="assets/wave.svg" alt="" width="42" height="36">Xingfa Wang</a>
+      <nav id="nav" aria-label="Main">
+        <a href="#about" aria-current="location" data-zh="关于我">About</a>
+        <a href="#news" data-zh="动态">News</a>
+        <a href="#publications" data-zh="论文">Publications</a>
+        <a href="#datasets" data-zh="数据集">Datasets</a>
+      </nav>
+      <div class="tools" hidden>
+        <button id="language" lang="zh-CN"><svg aria-hidden="true"><use href="#globe"/></svg><span>中文</span></button>
+        <button id="theme" class="icon-button" aria-label="Dark mode" aria-pressed="false">
+          <svg aria-hidden="true"><use href="#moon"/></svg>
+        </button>
+        <button id="menu-toggle" class="icon-button" aria-label="Menu" aria-controls="nav" aria-expanded="false">
+          <svg aria-hidden="true"><use href="#menu"/></svg>
+        </button>
       </div>
-    </nav>
+    </div>
   </header>
-
-  <main id="home" class="container layout">
-
-    <!-- Left profile card -->
-    <aside class="profile-card">
-      <img class="avatar" src="assets/img/1.jpg" alt="Xingfa Wang avatar" />
-
-      <h1>Xingfa Wang</h1>
-
-      <p class="muted">
-        Ph.D. student at Qingdao University of Technology
-      </p>
-
-      <p>
-        Underwater Computer Vision, Artificial Intelligence
-      </p>
-
-      <ul class="contact-list">
-        <li><span>📍</span> Qingdao, China</li>
-        <li><span>🏫</span> Qingdao University of Technology</li>
-        <li><span>✉️</span> xfwang_qut@163.com</li>
-        <li><span>🔗</span> <a href="https://github.com/xfwang-qut" target="_blank">GitHub</a></li>
-        <li><span>🎓</span> <a href="https://scholar.google.com/citations?user=IK9jUXQAAAAJ&hl=en" target="_blank">Google Scholar</a></li>
-        <li>
-          <span>
-            <img class="icon" src="assets/img/orcid.svg" alt="ORCID iD icon">
-          </span>
-          <a href="https://orcid.org/0009-0003-5698-7297" target="_blank">ORCID</a>
-        </li>
-      </ul>
-    </aside>
-
-    <!-- Right content -->
-    <section class="content">
-
-      <section id="about" class="content-section">
-        <h2>About Me</h2>
-
-        <p>
-         I am a Ph.D. student at Qingdao University of Technology. My research focuses on underwater computer vision, dense image prediction, instance segmentation, object detection, semantic segmentation, and frequency-aware deep learning.
-        </p>
-
-        <h3>Research Interests</h3>
-
-        <div class="tag-list">
-          <span>Underwater Image Understanding</span>
-          <span>Dense Image Prediction</span>
-          <span>Instance Segmentation</span>
-          <span>Semantic Segmentation</span>
-          <span>Object Detection</span>
-          <span>Frequency-aware Learning</span>
-          <span>Efficient Vision Models</span>
+  <main>
+    <section id="about" class="hero" aria-labelledby="name">
+      <div class="ocean" aria-hidden="true">
+        <img src="assets/ocean.webp" fetchpriority="high" alt="" width="2098" height="749">
+        <canvas></canvas>
+      </div>
+      <div class="wrap intro">
+        <div class="identity">
+          <img class="portrait" src="assets/img/1.jpg" width="96" height="96" alt="Xingfa Wang">
+          <div>
+            <h1 id="name">Xingfa Wang</h1>
+            <div class="location">
+              <svg aria-hidden="true"><use href="#pin"/></svg><span data-zh="中国 · 青岛">Qingdao, China</span>
+            </div>
+          </div>
         </div>
-      </section>
-
-      <section id="news" class="content-section">
-        <h2>News!!!</h2>
-        
-        <ul class="timeline">
-          <li><strong>2026.06</strong> — Our paper <em>Frequency-context dynamic convolution and a large-scale benchmark dataset for underwater dense image prediction</em> was published in <em>Knowledge-Based Systems</em>.</li>
-          <li><strong>2025.11</strong> — Our paper <em>HySaM: An improved hybrid SAM and Mask R-CNN for underwater instance segmentation</em> was published in <em>Journal of Visual Communication and Image Representation</em>.</li>
-        </ul>
-      </section>
-      <section id="publications" class="content-section">
-
-    <h2>Publications</h2>
-
-    <div class="pub-item">
-      <h3>Frequency-context dynamic convolution and a large-scale benchmark dataset for underwater dense image prediction</h3>
-      <p>
-        <strong>Xingfa Wang</strong>, Chenggang Dai, Chengjun Chen, Kunhua Liu, Mingxing Lin
-      </p>
-      <p>
-        <em>Knowledge-Based Systems</em>, 348:116393, 2026.
-      </p>
-      <p>
-        This paper proposes a frequency-context dynamic convolution for underwater dense image prediction and constructs a large-scale underwater benchmark dataset with 20,000 real-world underwater images, 15 object categories, and pixel-level mask annotations.
-      </p>
-      <p>
-        <a href="https://doi.org/10.1016/j.knosys.2026.116393" target="_blank">DOI</a> |
-        <a href="https://www.sciencedirect.com/science/article/pii/S0950705126011196" target="_blank">Paper</a> |
-        <a href="https://github.com/xfwang-qut/MarIS20K-QUT" target="_blank">Code / Dataset</a>
-      </p>
-    </div>
-
-    <div class="pub-item">
-      <h3>HySaM: An improved hybrid SAM and Mask R-CNN for underwater instance segmentation</h3>
-      <p>
-        <strong>Xingfa Wang</strong>, Chengjun Chen, Chenggang Dai, Kunhua Liu, Mingxing Lin
-      </p>
-      <p>
-        <em>Journal of Visual Communication and Image Representation</em>, 115:104656, 2026.
-      </p>
-      <p>
-        This paper proposes a hybrid SAM and Mask R-CNN framework for underwater instance segmentation and introduces the UW10K dataset, containing 13,551 underwater images and 22,968 annotated instances across 15 categories.
-      </p>
-      <p>
-        <a href="https://doi.org/10.1016/j.jvcir.2025.104656" target="_blank">DOI</a> |
-        <a href="https://www.sciencedirect.com/science/article/pii/S1047320325002706" target="_blank">Paper</a> |
-        <a href="https://github.com/xfwang-qut/HySaM" target="_blank">Code / Dataset</a>
-      </p>
-    </div>
-
-  </section>
-      
-      <section id="patents" class="content-section">
-        <h2>Patents</h2>
-
-        <div class="pub-item">
-          <h3>Patent Title Here</h3>
-
-          <p>
-            <strong>Xingfa Wang</strong>, ...
-          </p>
-
-          <p>
-            <em>Patent Pending</em>, 2026.
-          </p>
+        <p class="bio" lang="en">I’m a Ph.D. student at <strong>Qingdao University of Technology</strong>. My research focuses on <strong>underwater computer vision</strong>, dense image prediction, and frequency-aware deep learning.</p>
+        <p class="bio" lang="zh-CN" hidden>我在<strong>青岛理工大学</strong>攻读博士学位，研究方向为<strong>水下计算机视觉</strong>、图像密集预测与频率感知深度学习。</p>
+        <div class="social">
+          <a href="mailto:xfwang_qut@163.com" class="primary" title="xfwang_qut@163.com">
+            <svg aria-hidden="true"><use href="#mail"/></svg><span data-zh="邮箱">Email</span>
+          </a>
+          <a href="https://scholar.google.com/citations?user=IK9jUXQAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#scholar"/></svg><span data-zh="谷歌学术">Google Scholar</span>
+          </a>
+          <a href="https://github.com/xfwang-qut" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <a href="https://orcid.org/0009-0003-5698-7297" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#orcid"/></svg>ORCID</a>
         </div>
-      </section>
-
-      <section id="awards" class="content-section">
-        <h2>Awards & Honors</h2>
-
-        <ul class="timeline">
-          <li><strong>2026</strong> — Award or honor title here.</li>
-          <li><strong>2025</strong> — Scholarship, competition award, or academic honor here.</li>
-        </ul>
-      </section>
-
+      </div>
+      <button class="motion icon-button" aria-label="Pause animation" hidden><svg aria-hidden="true"><use href="#pause"/></svg></button>
     </section>
+
+    <div class="wrap content">
+      <div class="overview">
+        <section id="news" aria-labelledby="news-heading">
+          <h2 id="news-heading"><span data-zh="最新动态">News</span><svg aria-hidden="true"><use href="#waves"/></svg></h2>
+          <ol class="timeline">
+            <li>
+              <time datetime="2026-06" data-zh="2026 年 6 月">Jun 2026</time>
+              <p lang="en">Our paper on <a href="#fcdconv">FCDConv and MarIS20K-QUT</a> appeared in <em>Knowledge-Based Systems</em>.</p>
+              <p lang="zh-CN" hidden>我们关于 <a href="#fcdconv">FCDConv 和 MarIS20K-QUT</a> 的论文已在 <em>Knowledge-Based Systems</em> 在线发表。</p>
+            </li>
+            <li>
+              <time datetime="2025-11" data-zh="2025 年 11 月">Nov 2025</time>
+              <p lang="en">Our <a href="#hysam">HySaM</a> paper appeared in the <em>Journal of Visual Communication and Image Representation</em>.</p>
+              <p lang="zh-CN" hidden>我们的 <a href="#hysam">HySaM</a> 论文已在 <em>Journal of Visual Communication and Image Representation</em> 在线发表。</p>
+            </li>
+          </ol>
+        </section>
+        <section id="research" aria-labelledby="research-heading">
+          <h2 id="research-heading"><span data-zh="研究方向">Research Interests</span><svg aria-hidden="true"><use href="#waves"/></svg></h2>
+          <ul class="interests">
+            <li data-zh="水下图像理解">Underwater image understanding</li>
+            <li data-zh="目标检测与密集预测">Object detection and dense prediction</li>
+            <li data-zh="实例分割与语义分割">Instance and semantic segmentation</li>
+            <li data-zh="频率感知学习与高效视觉模型">Efficient, frequency-aware vision models</li>
+          </ul>
+        </section>
+      </div>
+      <section class="block" id="publications" aria-labelledby="pub-heading">
+        <div class="section-title">
+          <h2 id="pub-heading"><span data-zh="发表论文">Publications</span><svg aria-hidden="true"><use href="#waves"/></svg></h2>
+          <a href="https://scholar.google.com/citations?user=IK9jUXQAAAAJ&amp;hl=en" rel="noopener" target="_blank" class="more"><span data-zh="谷歌学术">Google Scholar</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+        <article class="publication" id="fcdconv" aria-labelledby="fcdconv-title">
+          <figure>
+            <div class="comparison">
+              <img width="900" height="600" loading="lazy" src="assets/turtle.webp" alt="A sea turtle swimming over a reef">
+              <svg class="mask" viewBox="0 0 900 600" aria-hidden="true">
+                <path fill="#24eac6" d="M153 217Q146 174 166 166Q230 139 310 192Q346 148 392 142Q535 108 644 191Q682 220 721 236L718 251L703 257Q775 256 814 305L823 326Q814 342 757 313L672 283L658 290Q695 313 705 350Q691 371 603 312L539 327Q618 430 648 495Q638 518 511 430L419 341Q343 346 268 300L237 298Q201 318 156 363L99 422Q80 422 85 381Q95 302 225 263Q160 236 153 217Z"/>
+              </svg>
+              <div class="handle" aria-hidden="true"><svg><use href="#drag"/></svg></div>
+              <input type="range" min="0" max="100" value="49" aria-labelledby="fcdconv-label" hidden>
+            </div>
+            <figcaption id="fcdconv-label"><span data-zh="海龟掩膜示意">Sea turtle mask illustration</span> <span class="hint" data-zh="· 拖动对比">· Drag to compare</span></figcaption>
+          </figure>
+          <div class="info">
+            <h3 id="fcdconv-title" lang="en"><a href="https://doi.org/10.1016/j.knosys.2026.116393" target="_blank" rel="noopener">Frequency-context dynamic convolution and a large-scale benchmark dataset for underwater dense image prediction</a></h3>
+            <p class="authors"><strong>Xingfa Wang</strong>, Chenggang Dai, Chengjun Chen, Kunhua Liu, Mingxing Lin</p>
+            <p class="journal" lang="en"><em>Knowledge-Based Systems</em> 348, 116393 (2026)</p>
+            <p class="summary" data-zh="FCDConv 结合频率信息和空间上下文，减轻水下散射噪声的影响。我们还构建了包含 20,000 张像素级标注水下图像的 MarIS20K-QUT 基准数据集。">FCDConv uses frequency and spatial cues to suppress noise from underwater scattering. We also introduce MarIS20K-QUT, a benchmark of 20,000 underwater images with pixel-level annotations.</p>
+            <div class="paper-links">
+              <a href="https://www.sciencedirect.com/science/article/pii/S0950705126011196" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#paper"/></svg><span data-zh="论文">Paper</span></a>
+              <a href="https://doi.org/10.1016/j.knosys.2026.116393" target="_blank" rel="noopener">DOI<svg aria-hidden="true"><use href="#external"/></svg></a>
+              <a href="https://github.com/xfwang-qut/MarIS20K-QUT" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg><span data-zh="代码与数据">Code &amp; data</span></a>
+              <button class="cite" aria-haspopup="dialog" hidden><svg aria-hidden="true"><use href="#quote"/></svg><span data-zh="引用">BibTeX</span></button>
+            </div>
+            <template>@article{Wang2026FCDConv,
+  title = {Frequency-context dynamic convolution and a large-scale benchmark dataset for underwater dense image prediction},
+  author = {Xingfa Wang and Chenggang Dai and Chengjun Chen and Kunhua Liu and Mingxing Lin},
+  journal = {Knowledge-Based Systems},
+  volume = {348},
+  pages = {116393},
+  year = {2026},
+  doi = {10.1016/j.knosys.2026.116393}
+}</template>
+          </div>
+        </article>
+
+        <article class="publication" id="hysam" aria-labelledby="hysam-title">
+          <figure>
+            <div class="comparison">
+              <img width="900" height="600" loading="lazy" src="assets/fish.webp" alt="Three clownfish above an anemone">
+              <svg class="mask" viewBox="0 0 900 600" aria-hidden="true">
+                <path fill="#54e9ea" d="M164 198L182 199Q172 132 254 156L281 161Q339 96 361 165Q416 186 453 235Q465 265 405 288L345 303Q330 335 288 326Q280 318 291 295L262 292Q210 316 181 295Q169 285 181 260Q162 257 134 276Q82 287 77 230Q84 139 147 184Z"/>
+                <path fill="#f496ff" d="M577 123L592 126Q584 89 624 107L635 105Q655 74 673 107Q715 125 716 146Q706 164 665 170Q632 200 638 167Q571 176 589 154Q577 151 563 160Q529 162 544 127Q552 106 577 123Z"/>
+                <path fill="#dcff5d" d="M585 347Q591 328 658 312Q677 276 713 318L721 327Q782 314 766 366L792 371Q827 361 829 395Q824 454 767 417L750 407Q749 447 698 410L674 407Q675 448 639 406Q567 364 585 347Z"/>
+              </svg>
+              <div class="handle" aria-hidden="true"><svg><use href="#drag"/></svg></div>
+              <input type="range" min="0" max="100" value="49" aria-labelledby="hysam-label" hidden>
+            </div>
+            <figcaption id="hysam-label"><span data-zh="鱼类实例掩膜示意">Fish instance mask illustration</span> <span class="hint" data-zh="· 拖动对比">· Drag to compare</span></figcaption>
+          </figure>
+          <div class="info">
+            <h3 id="hysam-title" lang="en"><a href="https://doi.org/10.1016/j.jvcir.2025.104656" target="_blank" rel="noopener">HySaM: An improved hybrid SAM and Mask R-CNN for underwater instance segmentation</a></h3>
+            <p class="authors"><strong>Xingfa Wang</strong>, Chengjun Chen, Chenggang Dai, Kunhua Liu, Mingxing Lin</p>
+            <p class="journal" lang="en"><em>Journal of Visual Communication and Image Representation</em> 115, 104656 (2026)</p>
+            <p class="summary" data-zh="我们结合 SAM 和 Mask R-CNN 分割水下图像中的单个目标，并发布了含 15 个类别、22,968 个标注实例的 UW10K 数据集。">We combine SAM and Mask R-CNN to segment individual objects underwater and introduce UW10K, a dataset with 22,968 annotated instances in 15 categories.</p>
+            <div class="paper-links">
+              <a href="https://www.sciencedirect.com/science/article/pii/S1047320325002706" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#paper"/></svg><span data-zh="论文">Paper</span></a>
+              <a href="https://doi.org/10.1016/j.jvcir.2025.104656" target="_blank" rel="noopener">DOI<svg aria-hidden="true"><use href="#external"/></svg></a>
+              <a href="https://github.com/xfwang-qut/HySaM" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg><span data-zh="代码与数据">Code &amp; data</span></a>
+              <button class="cite" aria-haspopup="dialog" hidden><svg aria-hidden="true"><use href="#quote"/></svg><span data-zh="引用">BibTeX</span></button>
+            </div>
+            <template>@article{Wang2026HySaM,
+  title = {{HySaM}: An improved hybrid {SAM} and {Mask R-CNN} for underwater instance segmentation},
+  author = {Xingfa Wang and Chengjun Chen and Chenggang Dai and Kunhua Liu and Mingxing Lin},
+  journal = {Journal of Visual Communication and Image Representation},
+  volume = {115},
+  pages = {104656},
+  year = {2026},
+  doi = {10.1016/j.jvcir.2025.104656}
+}</template>
+          </div>
+        </article>
+      </section>
+
+      <section class="block" id="datasets" aria-labelledby="data-heading">
+        <h2 id="data-heading"><span data-zh="水下数据集">Datasets</span><svg aria-hidden="true"><use href="#waves"/></svg></h2>
+        <div class="data-row">
+          <h3><a href="https://github.com/xfwang-qut/MarIS20K-QUT" target="_blank" rel="noopener">MarIS20K-QUT</a></h3>
+          <p data-zh="20,000 张图像，15 个类别，提供目标框和实例掩膜。">20,000 images across 15 categories with bounding boxes and instance masks.</p>
+          <a class="more" href="https://drive.google.com/file/d/1fl39lP8xc3rGg3vFCuet6tAYzvs45x9R/view?usp=drive_link" target="_blank" rel="noopener"><span data-zh="获取数据集">Get dataset</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+        <div class="data-row">
+          <h3><a href="https://github.com/xfwang-qut/HySaM" target="_blank" rel="noopener">UW10K</a></h3>
+          <p data-zh="13,551 张图像，15 个类别，共 22,968 个标注实例。">13,551 images with 22,968 annotated instances across 15 categories.</p>
+          <a class="more" href="https://drive.google.com/file/d/1db7C9Vb2RIqU_1MEvYavfgk0hNiNhJTf/view?usp=drive_link" target="_blank" rel="noopener"><span data-zh="获取数据集">Get dataset</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+      </section>
+      <!-- Add patents and awards here when there are entries to share. -->
+    </div>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      © <span id="year"></span> Xingfa Wang
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Xingfa Wang</span>
+      <a href="mailto:xfwang_qut@163.com">xfwang_qut@163.com</a>
+      <a href="#home" class="more"><span data-zh="返回顶部">Back to top</span><svg aria-hidden="true"><use href="#up"/></svg></a>
     </div>
   </footer>
 
-  <script src="assets/js/main.js"></script>
+  <dialog id="citation" aria-labelledby="citation-title">
+    <div class="section-title">
+      <h2 id="citation-title">BibTeX</h2>
+      <form method="dialog"><button class="icon-button" aria-label="Close"><svg aria-hidden="true"><use href="#x"/></svg></button></form>
+    </div>
+    <pre tabindex="0"></pre>
+    <button id="copy-citation" class="primary"><svg aria-hidden="true"><use href="#copy"/></svg><span data-zh="复制引用">Copy BibTeX</span></button>
+    <span id="copy-status" role="status"></span>
+  </dialog>
 </body>
 </html>
