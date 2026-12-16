@@ -17,6 +17,28 @@
     } catch {}
   </script>
   <link rel="stylesheet" href="assets/home.css">
+  <style>
+    .patent { display: grid; grid-template-columns: 19% 1fr; gap: 20px; margin-top: 26px; }
+    .patent-status { color: var(--blue); font-weight: 650; }
+    .patent-status svg { vertical-align: -.22em; margin-right: 5px; }
+    .patent-date { display: block; color: var(--muted); font-size: .93rem; margin-top: 4px; }
+    .patent h3 { text-wrap: balance; }
+    .patent .journal { margin-top: 9px; }
+    .patent .journal span { display: inline-block; }
+    @media (min-width: 801px) and (max-width: 960px) {
+      .topbar, nav { gap: 16px; }
+      .tools::before { margin-right: 2px; }
+    }
+    @media (max-width: 800px) {
+      .patent { grid-template-columns: 1fr; gap: 12px; }
+      .patent-date { display: inline; margin-left: 8px; }
+      .patent h3 { text-wrap: pretty; }
+    }
+    @media (max-width: 450px) {
+      #patent-heading svg { display: none; }
+      nav { flex-wrap: wrap; }
+    }
+  </style>
   <script src="assets/home.js" defer></script>
   <script src="assets/ocean.js" defer></script>
 </head>
@@ -55,6 +77,7 @@
         <a href="#news" data-zh="动态">News</a>
         <a href="#publications" data-zh="论文">Publications</a>
         <a href="#datasets" data-zh="数据集">Datasets</a>
+        <a href="#patents" data-zh="专利">Patents</a>
       </nav>
       <div class="tools" hidden>
         <button id="language" lang="zh-CN"><svg aria-hidden="true"><use href="#globe"/></svg><span>中文</span></button>
@@ -108,6 +131,11 @@
               <time datetime="2026-06" data-zh="2026 年 6 月">Jun 2026</time>
               <p lang="en">Our paper on <a href="#fcdconv">FCDConv and MarIS20K-QUT</a> appeared in <em>Knowledge-Based Systems</em>.</p>
               <p lang="zh-CN" hidden>我们关于 <a href="#fcdconv">FCDConv 和 MarIS20K-QUT</a> 的论文已在 <em>Knowledge-Based Systems</em> 在线发表。</p>
+            </li>
+            <li>
+              <time datetime="2026-03-03" data-zh="2026 年 3 月">Mar 2026</time>
+              <p lang="en">Our <a href="#patents">sea turtle instance segmentation</a> patent was granted in China.</p>
+              <p lang="zh-CN" hidden>我们的<a href="#patents">海龟实例分割发明专利</a>获得国家知识产权局授权。</p>
             </li>
             <li>
               <time datetime="2025-11" data-zh="2025 年 11 月">Nov 2025</time>
@@ -217,7 +245,27 @@
           <a class="more" href="https://drive.google.com/file/d/1db7C9Vb2RIqU_1MEvYavfgk0hNiNhJTf/view?usp=drive_link" target="_blank" rel="noopener"><span data-zh="获取数据集">Get dataset</span><svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
       </section>
-      <!-- Add patents and awards here when there are entries to share. -->
+
+      <section class="block" id="patents" aria-labelledby="patent-heading">
+        <div class="section-title">
+          <h2 id="patent-heading"><span data-zh="发明专利">Patents</span><svg aria-hidden="true"><use href="#waves"/></svg></h2>
+          <p lang="en"><a class="more" href="https://patents.google.com/patent/CN120689356B/en" target="_blank" rel="noopener">CN 120689356 B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+          <p lang="zh-CN" hidden><a class="more" href="https://patents.google.com/patent/CN120689356B/zh" target="_blank" rel="noopener">CN 120689356 B<svg aria-hidden="true"><use href="#external"/></svg></a></p>
+        </div>
+        <article class="patent" aria-labelledby="turtle-patent">
+          <div>
+            <span class="patent-status"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span data-zh="已授权">Granted</span></span>
+            <time class="patent-date" datetime="2026-03-03" data-zh="2026 年 3 月 3 日">March 3, 2026</time>
+          </div>
+          <div class="info">
+            <h3 id="turtle-patent" data-zh="基于权重低秩分解和特征强化的海龟实例分割方法及系统">Method and System for Sea Turtle Instance Segmentation Using Low-Rank Weight Decomposition and Feature Enhancement</h3>
+            <p class="authors" lang="en">Chenggang Dai, <strong>Xingfa Wang</strong>, Chengjun Chen, Kunhua Liu, Mingxing Lin, Liang Pei, Zuofu Wu</p>
+            <p class="authors" lang="zh-CN" hidden>代成刚、<strong>王兴发</strong>、陈成军、刘坤华、林明星、裴亮、吴佐辅</p>
+            <p class="journal" lang="en">Chinese invention patent <span>ZL 2025 1 0862537.7</span> · Filed June 25, 2025<br>Granted to Qingdao University of Technology</p>
+            <p class="journal" lang="zh-CN" hidden>中国发明专利 <span>ZL 2025 1 0862537.7</span> · 申请日 2025 年 6 月 25 日<br>专利权人　青岛理工大学</p>
+          </div>
+        </article>
+      </section>
     </div>
   </main>
 
